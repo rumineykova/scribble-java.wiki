@@ -29,27 +29,28 @@ Here are few tips on troubleshooting from my personal experience. I have tried i
 **Steps to add Z3 on Ubuntu:**
  
 1. Download the file from https://www.sosy-lab.org/ivy/org.sosy_lab/javasmt-solver-z3/
-1.1 you need: 
-com.microsoft.z3-z3-4.4.1-1394-gd12efb6.jar 
-libz3-z3-4.4.1-1394-gd12efb6.so
-libz3java-z3-4.4.1-1394-gd12efb6.so
+   1. you need: 
+     1. com.microsoft.z3-z3-4.4.1-1394-gd12efb6.jar 
+     2. libz3-z3-4.4.1-1394-gd12efb6.so
+     3. libz3java-z3-4.4.1-1394-gd12efb6.so
  
-Rename the files as to omit the long numbers (see below). 
-In the end you should have the following files: 
-folder: /homes/rn710/.m2/repository/org/sosy-lab/native/x86_64-linux
-inside the folder: 
-com.microsoft.z3.jar
-libz3.so
-libz3java.so
-3) in the folder where the smt-jar is, put the z3 jar and rename it to:
+2. Rename the files as to omit the long numbers (see below). 
+   2. In the end you should have the following files inside folder: 
+    /homes/rn710/.m2/repository/org/sosy-lab/native/x86_64-linux
+     1. com.microsoft.z3.jar
+     2. libz3.so
+     3. libz3java.so
+3. In the folder where the smt-jar is, put the z3 jar and rename it to:
 com.microsoft.z3.jar 
-/homes/your_user_name/.m2/repository/org/sosy-lab/java-smt/1.0.1
+
+The folder shuold be in : /homes/your_user_name/.m2/repository/org/sosy-lab/java-smt/1.0.1
  
-Terminology, examples, and workflows:
-Annotations
+## Terminology, examples, and workflows:
+---
+* Annotations
 We call annotations  message payloads with data types and variables:
 For example (x:Int) is an annotated payload in the protocol below: 
-msg(x:Int) from A to B; 
+    msg(x:Int) from A to B; 
  
 All new files related to Annotations are in scribble-core and are prefixed Annot. 
  
