@@ -47,7 +47,7 @@ com.microsoft.z3.jar
 
 The folder shuold be in : /homes/your_user_name/.m2/repository/org/sosy-lab/java-smt/1.0.1
  
-## Terminology, examples, and workflows:
+## Hello world of annotations and assertions
 ---
 * **Annotations**
 
