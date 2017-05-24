@@ -47,9 +47,8 @@ com.microsoft.z3.jar
 
 The folder shuold be in : /homes/your_user_name/.m2/repository/org/sosy-lab/java-smt/1.0.1
  
-## Hello world of annotations and assertions
+## Annotations
 ---
-* **Annotations**
 
 Annotations are  message payloads with data types and variables. 
 
@@ -58,7 +57,9 @@ For example (x:Int) is an annotated payload in the protocol below:
  
 All new files related to Annotations are in scribble-core and are prefixed Annot. 
  
-* **Assertions**
+## Assertions
+
+---
 
 Assertions are constraints on messages interactions:  
 
