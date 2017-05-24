@@ -1,4 +1,4 @@
-## Scribble extended with annotated message payload with assertions.  
+## Scribble Extensions: Annotated Payloads and Assertions.  
 
 
 Prerequisites: 
@@ -61,6 +61,7 @@ All new files related to Annotations are in scribble-core and are prefixed Annot
 We call assertions the constraints on messages interactions:  
 
 For example, ````@[x<y]```` is the assertion for the message exchange given below: 
+
 ````
 @[x<y]
 msg(x:Int) from A to B; 
@@ -73,19 +74,22 @@ All new files regarding Assertions are in the scribble-assertions module.
 
 * Annotations:
   * only knows variables can be forwarded
-OK:
-````msg(x:Int) from A to B; 
-    msg(x) from B to C; 
+
 ````
-Not OK:
-```msg(x:Int) from A to B; 
-   msg(y) from B to C; 
+msg(x:Int) from A to B; // OK 
+msg(x) from B to C; 
+````
+
+```
+msg(x:Int) from A to B; //NOT OK
+msg(y) from B to C; 
 ````
  
   * variables declarations cannot be repeated 
-Note OK: 
-````msg(x:Int) from A to B; 
-    msg(x:Int) from C to D;  
+
+````
+msg(x:Int) from A to B; // NOT OK 
+msg(x:Int) from C to D;  
 ````
  
 * Assertion: 
@@ -97,12 +101,14 @@ Note OK:
 msg(x:Int) from A to B; 
 @[y>10 && y=x]
 msg(y:Int) from C to D;  
-```
+````
+
   * for all variables of past constraints we can find a solution for a current constraint 
-````[x<10]
-    MSG(x:Integer) from A to B;
-    [x>y && y>6]
-    MSG(y:Integer) from B to A;
+````
+[x<10]
+MSG(x:Integer) from A to B;
+[x>y && y>6]
+MSG(y:Integer) from B to A;
 ````
  
 ## TODO: 
@@ -120,7 +126,7 @@ msg(y:Int) from C to D;
 #### Z3 checking: 
 
 FormulaUtil.check() is the main function where the Z3 magic happens. 
-It checks that a given formula A is deducible from another formula B by createing a Z3 formula that says that For all variables in B such that B is satisfiable there exist values for the variables in A such that A is also satisfiable 
+It checks that a given formula A is deducible from another formula B by creating a Z3 formula that says that For all variables in B such that B is satisfiable there exist values for the variables in A such that A is also satisfiable 
  
 ### Antlr Grammar for Assertions
 
