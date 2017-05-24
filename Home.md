@@ -16,18 +16,20 @@ https://github.com/sosy-lab/java-smt
  
 Here are few tips on troubleshooting from my personal experience. I have tried it so far on iOS and Ubuntu:
  
-Steps to add Z3 on iOS
+**Steps to add Z3 on iOS**
  
-Install from Z3 github:
-use --java option for make script/python 
-create directory ‘native/x86_64-linux/’ inside the repository of java-smt, which should be smth like: /homes/username/.m2/repository/org/sosy-lab
-Move the compiled files to native/x86_64-linux/
-set the dyl environment in Eclipse as part of your run configuration
+1. Install from Z3 github:
+1.  use --java option for make script/python 
+1. create directory ‘native/x86_64-linux/’ inside the repository of java-smt, which should be smth like: 
+    /homes/username/.m2/repository/org/sosy-lab
+
+1. Move the compiled files to native/x86_64-linux/
+1. Set the dyl environment in Eclipse as part of your run configuration
  
-Steps to add Z3 on Ubuntu:
+**Steps to add Z3 on Ubuntu:**
  
-Download the file from https://www.sosy-lab.org/ivy/org.sosy_lab/javasmt-solver-z3/
-you need: 
+1. Download the file from https://www.sosy-lab.org/ivy/org.sosy_lab/javasmt-solver-z3/
+1.1 you need: 
 com.microsoft.z3-z3-4.4.1-1394-gd12efb6.jar 
 libz3-z3-4.4.1-1394-gd12efb6.so
 libz3java-z3-4.4.1-1394-gd12efb6.so
