@@ -19,27 +19,27 @@ Here are few tips on troubleshooting from my personal experience. I have tried i
 **Steps to add Z3 on iOS**
  
 1. Install from Z3 github:
-1.  use --java option for make script/python 
-1. create directory ‘native/x86_64-linux/’ inside the repository of java-smt, which should be smth like: 
+2.  use --java option for make script/python 
+3. create directory ‘native/x86_64-linux/’ inside the repository of java-smt, which should be smth like: 
     /homes/username/.m2/repository/org/sosy-lab
 
-1. Move the compiled files to native/x86_64-linux/
-1. Set the dyl environment in Eclipse as part of your run configuration
+4. Move the compiled files to native/x86_64-linux/
+5. Set the dyl environment in Eclipse as part of your run configuration
  
 **Steps to add Z3 on Ubuntu:**
  
 1. Download the file from https://www.sosy-lab.org/ivy/org.sosy_lab/javasmt-solver-z3/
-   1. you need: 
-     1. com.microsoft.z3-z3-4.4.1-1394-gd12efb6.jar 
-     2. libz3-z3-4.4.1-1394-gd12efb6.so
-     3. libz3java-z3-4.4.1-1394-gd12efb6.so
+   1. You need to download: 
+     * com.microsoft.z3-z3-4.4.1-1394-gd12efb6.jar 
+     * libz3-z3-4.4.1-1394-gd12efb6.so
+     * libz3java-z3-4.4.1-1394-gd12efb6.so
  
 2. Rename the files as to omit the long numbers (see below). 
-   2. In the end you should have the following files inside folder: 
+   2. In the end you should have the following files inside folder 
     /homes/rn710/.m2/repository/org/sosy-lab/native/x86_64-linux
-     1. com.microsoft.z3.jar
-     2. libz3.so
-     3. libz3java.so
+     * com.microsoft.z3.jar
+     * libz3.so
+     * libz3java.so
 3. In the folder where the smt-jar is, put the z3 jar and rename it to:
 com.microsoft.z3.jar 
 
