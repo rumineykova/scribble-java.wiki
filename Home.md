@@ -48,7 +48,7 @@ com.microsoft.z3.jar
 The folder should be in : /homes/your_user_name/.m2/repository/org/sosy-lab/java-smt/1.0.1
 
 **Steps to add Z3 on Windows**
-1. Download the binaries from here: 
+1. Download the z3 binaries from here https://github.com/Z3Prover/z3/releases 
 
 2. Copy the following files to 
 C:\Documents and Settings\your_user_name\.m2\repository\org\sosy-lab\java-smt\native\x86_64-windows
