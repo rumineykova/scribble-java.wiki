@@ -61,10 +61,10 @@ C:\Documents and Settings\your_user_name\.m2\repository\org\sosy-lab\java-smt\na
 
 
 In the end you should have the following files in your_path_to_macven_repositories\.m2\repository\org\sosy-lab\java-smt\native\x86_64-windows   
-   *  libz3.dll
-   *  libz3java.dll
-   *  z3.dll
-   *  z3java.dll
+      *  libz3.dll
+      *  libz3java.dll
+      *  z3.dll
+      *  z3java.dll
 4. Add the com.microsoft.z3.jar (from the Z3 binaries you downloaded earlier in step 1) to the folder where java-smt.jar is. For example, it should be in: C:\Documents and Settings\your_user_name\.m2\repository\org\sosy-lab\java-smt\1.0.1
 
 5. To use java-smt with z3 from eclipse, add the path to the z3 related dlls to the java.library.path. 
