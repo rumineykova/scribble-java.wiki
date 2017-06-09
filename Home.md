@@ -28,7 +28,7 @@ Here are few tips on troubleshooting from my personal experience. I have tried i
  
 **Steps to add Z3 on Ubuntu:**
  
-1. Download the file from https://www.sosy-lab.org/ivy/org.sosy_lab/javasmt-solver-z3/
+1. Download the file from [https://github.com/Z3Prover/z3/releases](https://github.com/Z3Prover/z3/releases)
    
    You need to download: 
      * com.microsoft.z3-z3-4.4.1-1394-gd12efb6.jar 
