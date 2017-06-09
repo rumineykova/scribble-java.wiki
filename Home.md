@@ -60,7 +60,7 @@ C:\Documents and Settings\your_user_name\.m2\repository\org\sosy-lab\java-smt\na
    * copy libz3java.dll and name it z3java.dll
 
 
-In the end you should have the following file in your_path_to_macven_repositories\.m2\repository\org\sosy-lab\java-smt\native\x86_64-windows   
+In the end you should have the following files in your_path_to_macven_repositories\.m2\repository\org\sosy-lab\java-smt\native\x86_64-windows   
    *  libz3.dll
    *  libz3java.dll
    *  z3.dll
