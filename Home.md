@@ -71,10 +71,8 @@ In the end you should have the following file in your_path_to_macven_repositorie
 
 You can do that by choosing from Eclipse Run Configurations -> Go to Arguments tab -> add VM arguments. Add: 
 ````
--Djava.library.path="C:\Documents and Settings\your_user_name\.m2\repository\org\sosy-lab\java-smt\native\x86_64-windows;${env_var:PATH}"````
-
-
-    
+-Djava.library.path="C:\Documents and Settings\your_user_name\.m2\repository\org\sosy-lab\java-smt\native\x86_64-windows;${env_var:PATH}"
+```` 
 
 ## Annotations
 ---
