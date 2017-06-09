@@ -58,6 +58,8 @@ C:\Documents and Settings\your_user_name\.m2\repository\org\sosy-lab\java-smt\na
 3. Temporary fix (Java-SMT has a bug and requires loading of z3.dll and z3java.dll which is unnecessary)
    * rename Microsoft.z3.dll to z3.dll
    * copy libz3java.dll and name it z3java.dll
+
+
 In the end you should have the following file in your_path_to_macven_repositories\.m2\repository\org\sosy-lab\java-smt\native\x86_64-windows   
    *  libz3.dll
    *  libz3java.dll
@@ -68,7 +70,8 @@ In the end you should have the following file in your_path_to_macven_repositorie
 5. To use java-smt with z3 from eclipse, add the path to the z3 related dlls to the java.library.path. 
 
 You can do that by choosing from Eclipse Run Configurations -> Go to Arguments tab -> add VM arguments. Add: 
--Djava.library.path="C:\Documents and Settings\your_user_name\.m2\repository\org\sosy-lab\java-smt\native\x86_64-windows;${env_var:PATH}"
+````
+-Djava.library.path="C:\Documents and Settings\your_user_name\.m2\repository\org\sosy-lab\java-smt\native\x86_64-windows;${env_var:PATH}"````
 
 
     
