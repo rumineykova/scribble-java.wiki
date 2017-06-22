@@ -173,7 +173,7 @@ msg(x:Int) from A to B;
 msg(y:Int) from C to D; // Here the assertion does not refer to the annotated code
 ````
 * Choice merging (it is a design choice) 
-* guards on the assertion 
+* assertion on recursion
 * Maybe move the syntactic check to the model checker. Consider the protocol below: 
 
 ````
