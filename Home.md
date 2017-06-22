@@ -172,4 +172,17 @@ msg(x:Int) from A to B;
 @[x<8]
 msg(y:Int) from C to D; // Here the assertion does not refer to the annotated code
 ````
+* Choice merging (it is a design choice) 
+* guards on the assertion 
+* Maybe move the syntactic check to the model checker. Consider the protocol below: 
 
+rec Loop {
+choice at A {
+msg(x:Int) from A to B; 
+} or {
+msg(z:Int) from A to B; // Here the assertion does not refer to the annotated code
+}
+msg(z) from A to C; // should be allowed. Currently it isn't. the syntactic checks detects that z is not in scope
+}
+````
+ 
