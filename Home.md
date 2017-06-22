@@ -164,7 +164,7 @@ Antlr file containing the assertions grammar is Assertion.g
    * add not
    * add true and false constants
 * Give warning when the type domain is not supported (Currently we only support assertions on Int)
-* Introduce4 Locality 
+* Introduce Locality 
 The protocol below should not be allowed
 ````
 @[x<10]
