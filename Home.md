@@ -158,6 +158,18 @@ Antlr file containing the assertions grammar is Assertion.g
  
 ## TODO: 
 ---
-* Sometimes the SMT checker is not terminating (should give a timeout)
 * Support only limited expressions in constraints (A && B )
 * Currently we parse the assertion nodes twice (should fix that)
+* Required changes to Assertion Grammar
+   * add not
+   * add true and false constants
+* Give warning when the type domain is not supported (Currently we only support assertions on Int)
+* Introduce4 Locality 
+The protocol below should not be allowed
+````
+@[x<10]
+msg(x:Int) from A to B; 
+@[x<8]
+msg(y:Int) from C to D; // Here the assertion does not refer to the annotated code
+````
+
