@@ -183,6 +183,7 @@ msg(x:Int) from A to B;
 } or {
 msg(z:Int) from A to B; // Here the assertion does not refer to the annotated code
 }
+}
 msg(z) from A to C; // should be allowed. Currently it isn't. the syntactic checks detects that z is not in scope
 }
 ````
