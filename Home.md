@@ -176,6 +176,7 @@ msg(y:Int) from C to D; // Here the assertion does not refer to the annotated co
 * guards on the assertion 
 * Maybe move the syntactic check to the model checker. Consider the protocol below: 
 
+````
 rec Loop {
 choice at A {
 msg(x:Int) from A to B; 
